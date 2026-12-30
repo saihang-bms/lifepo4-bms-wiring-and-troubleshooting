@@ -75,3 +75,11 @@ Record logs, alarm codes, and the full board order code before changing hardware
 - **4S–8S Bluetooth BMS (`0976`, `0973`, `0974`, `0975`):** Only approved order configurations support series pack connection, with total full-charge string voltage limited to **≤ 60 V** ([Series & Parallel Guide](https://www.shpcm.com/guides/series-parallel-lifepo4-bms-guide/)).
 - **12S–17S Traction (`0978`) & 8S–16S ESS (`0958`, `0977`):** **Do not connect packs in series.** A 100 V MOSFET rating is a component limit, not approval for series pack wiring.
 - **Lanmao Power / SHBMS App Note:** Earlier documentation referred to the *Lanmao Power* app. Current boards use the **SHBMS** app and **BmsTool V1.0.18**, available at https://www.shpcm.com/resources/#software. Confirm your board model and firmware version before pairing.
+
+---
+
+## Related Repositories
+
+- [lifepo4-bms-reference](https://github.com/saihang-bms/lifepo4-bms-reference) — 4S–16S active LiFePO4 BMS selection tables, English PDF briefs & cold-weather heating logic
+- [ess-inverter-can-rs485-protocols](https://github.com/saihang-bms/ess-inverter-can-rs485-protocols) — 21 CAN/RS485 inverter protocols across 16 brands for 0958/0977, 15-pack parallel & 5 A charge-limit rules
+- [SaiHang BMS GitHub profile](https://github.com/saihang-bms)
